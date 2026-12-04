@@ -118,6 +118,26 @@ header p {
   flex-shrink: 0;
 }
 
+.dot-presidio {
+  background: var(--presidio);
+  border: 1px solid var(--presidio-text);
+}
+
+.dot-clinica {
+  background: var(--clinica);
+  border: 1px solid var(--clinica-text);
+}
+
+.dot-repouso {
+  background: var(--repouso);
+  border: 1px solid var(--repouso-text);
+}
+
+.dot-hospital {
+  background: var(--hospital);
+  border: 1px solid var(--hospital-text);
+}
+
 .error-banner {
   display: none;
   background: #fee2e2;
@@ -358,9 +378,9 @@ table.desktop-table tbody td.week-label {
 .event-meta {
   display: block;
   font-size: 0.72rem;
-  opacity: 0.85;
+  opacity: 0.88;
   margin-top: 2px;
-  font-weight: 400;
+  font-weight: 500;
 }
 
 .presidio {
